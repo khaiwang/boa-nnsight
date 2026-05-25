@@ -1,0 +1,16 @@
+# Upstream BOA clone (reference only — `git clone -b mlsys2026ae https://github.com/shuyilinn/BOA.git BOA_ref`)
+BOA_ref/
+
+# Local HF cache symlink dir (points at the shared read-only model cache)
+hf_home/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Logs / scratch / editor
+*.log
+*.out
+*.swp
+*.tmp
